@@ -1,0 +1,50 @@
+.game-page {
+  background-image: url("../assets/background.jpeg");
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  width: 100%;
+  padding: 20px 0;
+}
+
+.game-board {
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 16px;
+  padding: 30px;
+  width: 90%;
+  max-width: 1200px; /* grows on laptop screens */
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.shapes-row {
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+}
+
+.shape-slider {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 180px; /* makes shapes + sliders bigger on laptops */
+  gap: 15px;
+}
+
+.drop-zone {
+  text-align: center;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: #f5c26b;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.mix-btn {
+  padding: 15px;
+  border-radius: 12px;
+  cursor: pointer;
+  width: 100%;
+}

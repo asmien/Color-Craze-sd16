@@ -1,0 +1,57 @@
+
+.header {
+  text-align: center;
+  padding: 20px;
+}
+
+.game-title {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.user-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.avatar-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+}
+
+.name-welcome {
+  text-align: left;
+}
+
+.name {
+  font-weight: bold;
+  margin: 0;
+}
+
+.welcome {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.buttons-row {
+  display: flex;
+  gap: 10px;
+}
+
+.buttons-row button {
+  padding: 8px 15px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
