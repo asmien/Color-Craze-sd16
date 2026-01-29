@@ -1,3 +1,6 @@
+
+
+/* Page Background */
 .result-page {
   background-image: url("../assets/background.jpeg");
   background-size: cover;
@@ -7,6 +10,7 @@
   padding: 20px 0;
 }
 
+/* Result container */
 .result-board {
   background-color: rgba(255, 255, 255, 0.9);
   border-radius: 16px;
@@ -15,18 +19,38 @@
   max-width: 1200px;
   margin: 40px auto;
   text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  align-items: center;
 }
 
+/* Star result container */
+.result-board > div {
+  margin-bottom: 15px;
+}
+
+/* GOLD RESET + SAVE BUTTONS */
 .buttons {
   display: flex;
   justify-content: center;
   gap: 15px;
   margin-top: 25px;
+  width: 100%;
 }
 
 .buttons button {
   flex: 1;
-  padding: 15px;
+  background: linear-gradient(135deg, #ffd700, #ffb700);
+  color: #3a2300;
+  border: none;
+  font-weight: 600;
   border-radius: 12px;
+  padding: 15px;
   cursor: pointer;
+  font-size: 1rem;
+}
+
+.buttons button:hover {
+  transform: scale(1.05);
 }
